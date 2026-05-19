@@ -1,0 +1,7 @@
+{
+  "goal": "Refactor authentication",
+  "acceptance_criteria": ["Ensure token validation is secure"],
+  "assumptions": ["The database schema is already updated"],
+  "non_goals": ["Do not rewrite the frontend UI"],
+  "active_files": ["src/main.rs"]
+}
